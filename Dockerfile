@@ -1,1 +1,1 @@
-FROM dhi.io/python:3.10-alpine3.22
+FROM dhi.io/python:3.14-alpine3.22@sha256:5df2d87016bee9da7cdf7f93f0c05cf99387584ce92e5975d7741aa6bfe38e05
